@@ -1,0 +1,211 @@
+/* Snake game styles - made by student */
+/* some styles are copied from w3schools lol */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a2e;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* ---- login page ---- */
+.login-box {
+    width: 350px;
+    margin: 100px auto;
+    background-color: #16213e;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #0f3460;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    color: #e94560;
+    font-size: 24px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    background: #0f3460;
+    border: 1px solid #e94560;
+    color: white;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #e94560;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background-color: #c73652;
+}
+
+.login-box a {
+    color: #e94560;
+}
+
+.msg {
+    color: yellow;
+    margin-bottom: 10px;
+    background: #333;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+/* ---- game page ---- */
+
+#topbar {
+    background: #16213e;
+    padding: 10px 20px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    border-bottom: 2px solid #e94560;
+}
+
+#topbar span {
+    font-size: 15px;
+}
+
+#logoutBtn {
+    margin-left: auto;
+    color: #e94560;
+    text-decoration: none;
+    border: 1px solid #e94560;
+    padding: 5px 12px;
+    border-radius: 4px;
+}
+
+#logoutBtn:hover {
+    background: #e94560;
+    color: white;
+}
+
+#gameArea {
+    position: relative;
+    display: inline-block;
+    margin: 20px;
+}
+
+#gameCanvas {
+    background-color: #0d0d1a;
+    border: 3px solid #e94560;
+    display: block;
+}
+
+/* overlay on canvas */
+#overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.75);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#overlay h2 {
+    font-size: 32px;
+    color: #e94560;
+}
+
+#overlay p {
+    font-size: 14px;
+    color: #aaa;
+}
+
+#startBtn {
+    padding: 12px 30px;
+    background: #e94560;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#startBtn:hover {
+    background: #c73652;
+}
+
+/* game over screen */
+#gameOverScreen {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#gameOverScreen h2 {
+    color: #e94560;
+    font-size: 28px;
+}
+
+#gameOverScreen button {
+    padding: 10px 25px;
+    background: #e94560;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* leaderboard */
+#leaderboard {
+    display: inline-block;
+    vertical-align: top;
+    background: #16213e;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+    width: 180px;
+    border: 1px solid #0f3460;
+}
+
+#leaderboard h3 {
+    color: #e94560;
+    margin-bottom: 10px;
+    font-size: 14px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+#playerList {
+    list-style: none;
+    font-size: 13px;
+}
+
+#playerList li {
+    padding: 5px 0;
+    border-bottom: 1px solid #222;
+    color: #ccc;
+}
+
+/* layout fix */
+body > #gameArea,
+body > #leaderboard {
+    vertical-align: top;
+}
